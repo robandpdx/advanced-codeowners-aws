@@ -12,14 +12,14 @@
     "@octokit/rest": "^22.0.0",
     "@probot/adapter-aws-lambda-serverless": "^4.0.2",
     "js-yaml": "^4.3.3",
-    "minimatch": "^10.2.5"
+    "minimatch": "^11.0.12"
   },
   "repository": "github:robandpdx/advanced-codeowners-aws",
   "keywords": [],
   "author": "Robert Anderson (https://github.com/robandpdx)",
   "license": "MIT",
   "devDependencies": {
-    "mocha": "^11.1.0",
+    "mocha": "^11.8.0",
     "nock": "^14.0.1",
     "smee-client": "^4.3.1",
     "uvu": "^0.5.6"
